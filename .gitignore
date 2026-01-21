@@ -1,0 +1,14 @@
+# Ignore personal data
+clips.db
+clipboard.db
+config.json
+clips_images/
+
+# Ignore build artifacts (too big for code repo)
+dist/
+build/
+*.spec
+__pycache__/
+
+# Ignore VS Code settings
+.vscode/

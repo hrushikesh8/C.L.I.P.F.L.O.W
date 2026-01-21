@@ -1,0 +1,34 @@
+customtkinter
+pyperclip
+Pillow
+
+
+# customtkinter: The UI library that gives us the modern, dark-mode look (instead of the default ugly Windows interface).
+
+# pyperclip: A simple library that lets Python read and write to your systems clipboard.
+
+# Pillow: The "Python Imaging Library." We need this to handle screenshots and resize images for the preview cards.
+
+# Create this file, run pip install -r requirements.txt in your terminal, and say "proceed" when you are ready for the Database.
+
+
+
+
+
+
+
+
+
+
+# customtkinter
+# pyperclip
+# Pillow
+
+# **To install everything at once:**
+# Open your terminal in the folder and run:
+
+# ```bash
+# pip install -r requirements.txt
+
+# This ensures your environment has all the necessary libraries for the UI (`customtkinter`),
+#  text copying (`pyperclip`), and image handling (`Pillow`).
