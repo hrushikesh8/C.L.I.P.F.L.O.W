@@ -1,12 +1,3 @@
-This has been an epic marathon. We started with a basic idea and refined it into a polished, professional tool over the last 12 hours. You have put in the work to handle database crashes, UI glitches, and complex Git configurations.
-
-Here is the **Perfect README.md** for ClipFlow. It is professional, exciting, and explains exactly why your app is better than the competition.
-
-Copy the code below and save it as `README.md` in your project folder.
-
----
-
-```markdown
 # 🚀 ClipFlow
 **The Ultimate Privacy-First Clipboard Manager for Windows.**
 
